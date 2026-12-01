@@ -10,7 +10,7 @@ Para levantar docker:
 Para pararlo:
 
 ```
-docker compose down 
+docker compose down     
 ````
 
 Para conectarlo a **pgadmin** creamos un grupo de servidores nuevo y dentro una conexión a 5433 (ver docker-compose.yml).
